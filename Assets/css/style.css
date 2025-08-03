@@ -1,0 +1,1994 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* top header start */
+.top-header-bg {
+    background-color: #474747;
+    color: white;
+}
+
+.top-header-bg .container p,
+.top-header-bg .container i {
+    font-size: 0.9vw;
+}
+
+.social-bg {
+    background-color: #f9f9f729;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* top header end */
+
+/*  navbar start */
+.top-navbar {
+    position: sticky;
+    z-index: 1;
+    top: -1%;
+    background-color: #F9F9F7;
+}
+
+.top-navbar h2 {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    color: #474747;
+    font-weight: 600;
+    font-size: 2.2vw;
+}
+
+.top-navbar ul {
+    margin-left: 5%;
+}
+
+.top-navbar ul a {
+    text-decoration: none;
+}
+
+.top-navbar ul li {
+    list-style: none;
+    font-size: 1vw;
+    font-weight: 600;
+    color: #2C2F24;
+}
+
+.top-navbar ul .link-active {
+    background-color: #DBDFD0;
+    padding: 2% 5% 2% 5% !important;
+    border-radius: 25px;
+}
+
+.top-navbar .navbar-btn-book button {
+    background-color: transparent;
+    border-radius: 25px;
+    padding: 5% 0% 5% 0%;
+    width: 150px;
+    border: 2px solid #2C2F24;
+    color: #182226;
+    font-weight: 700;
+    font-size: 1.2vw;
+}
+
+.top-navbar .mobile-menu ul button {
+    background-color: #AD343E;
+    border-radius: 25px;
+    padding: 3% 0% 3% 0%;
+    width: 180px;
+    border: 2px solid #2C2F24;
+    color: white;
+    font-weight: 700;
+    font-size: 3.5vw;
+}
+
+/*  navbar end */
+
+/* first body section start */
+.top-bg {
+    background-image: url(../images/bg.png);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+.top-bg h1 {
+    font-size: 5vw;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    color: #2C2F24;
+}
+
+.top-bg p {
+    font-size: 1vw;
+    color: #2C2F24;
+}
+
+.top-bg .left-btn {
+    background-color: #AD343E;
+    border-radius: 30px;
+    color: white;
+    border: 2px solid #AD343E;
+    padding: 2% 5% 2% 5%;
+    font-size: 1vw;
+    font-weight: 500;
+}
+
+.top-bg .left-btn:hover {
+    background-color: transparent;
+    color: #182226;
+}
+
+.top-bg .right-btn {
+    background-color: transparent;
+    border-radius: 30px;
+    color: #182226;
+    border: 2px solid #2C2F24;
+    padding: 2% 5% 2% 5%;
+    font-size: 1vw;
+    font-weight: 500;
+}
+
+.top-bg .right-btn:hover {
+    background-color: #AD343E;
+    color: white;
+    border: 2px solid #AD343E;
+}
+
+/* first body section end */
+
+/* start Browse Our Menu section */
+
+.browse-menu-sec {
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.browse-menu-sec h2 {
+    padding-bottom: 4%;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+    font-size: 3.5vw;
+    font-weight: 600;
+}
+
+.browse-menu-sec .card {
+    padding-bottom: 10%;
+    border-radius: 10px;
+    border: 2px solid #DBDFD0;
+}
+
+.browse-menu-sec .card .card-icons {
+    background-color: #9b9c9723;
+    padding: 8%;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-top: 12%;
+}
+
+.browse-menu-sec .card h3 {
+    margin-top: 10%;
+    font-size: 1.5vw;
+    font-weight: 700;
+    color: #2C2F24;
+}
+
+.browse-menu-sec .card p {
+    margin-top: 1%;
+    font-size: 1vw;
+    font-weight: 500;
+    color: #414536;
+    padding: 0 10% 0 10%;
+}
+
+.browse-menu-sec .card b {
+    margin-top: 5%;
+    font-size: 1vw;
+    font-weight: 800;
+    color: #AD343E;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.browse-menu-sec .card b:hover {
+    transform: scale(1.1);
+    transition: 0.6s;
+}
+
+/* start Browse Our Menu section */
+
+/* start about section */
+
+.address-sec {
+    background-color: #F9F9F7;
+    padding: 5% 0% 5% 0;
+}
+
+.left-bg {
+    background-image: url(../images/about-img.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    height: 65vh;
+    width: 75%;
+    position: relative;
+}
+
+.address-sec .address-main .left-bg .address {
+    position: absolute;
+    bottom: -60px;
+    right: -60px;
+    background: #474747;
+    color: white;
+    height: 240px;
+    width: 300px;
+    border-radius: 10px;
+    padding: 6% 6% 5% 6%;
+}
+
+.address-sec .address-main .left-bg .address h3 {
+    font-size: 1.1vw;
+    margin-bottom: 10%;
+    font-weight: 600;
+}
+
+.address-sec .address-main .left-bg .address p {
+    font-size: 0.7vw;
+}
+
+.address-sec .address-main .left-bg .address i {
+    font-size: 1vw;
+}
+
+.address-sec .address-main .right-sides h2 {
+    font-size: 4.1vw;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+}
+
+.address-sec .address-main .right-sides p {
+    font-size: 1vw;
+    color: #2C2F24;
+    margin-top: 4%;
+}
+
+.address-sec .address-main .right-sides button {
+    font-size: 1.1vw;
+    font-weight: 600;
+    color: #182226;
+    margin-top: 4%;
+    border: 2px solid #2C2F24;
+    border-radius: 30px;
+    padding: 2% 5% 2% 5%;
+}
+
+/* end about section */
+
+/* start offer section */
+
+.offer {
+    padding: 5% 0% 5% 0;
+}
+
+.offer h2 {
+    font-size: 4.1vw;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+    margin-bottom: 4%;
+}
+
+.offer .occasion img {
+    height: 100%;
+    width: 100%;
+}
+
+.offer .occasion h3 {
+    color: #2C2F24;
+    font-weight: 600;
+    font-size: 1.5vw;
+    margin: 10% 0 7% 0;
+}
+
+.offer .occasion p {
+    color: #414536;
+    font-weight: 400;
+    font-size: 1vw;
+}
+
+/* end offer section */
+
+/* start delivery section */
+.delivery-sec {
+    padding: 5% 0 5% 0;
+    background-color: #F9F9F7;
+}
+
+.delivery-sec .img-2 {
+    margin-top: 23%;
+}
+
+.delivery-sec .delivery-sec-RHS {
+    padding-left: 10%;
+}
+
+.delivery-sec .delivery-sec-RHS h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 4.1vw;
+    color: #2C2F24;
+}
+
+.delivery-sec .delivery-sec-RHS p {
+    font-size: 1vw;
+    color: #414536;
+    margin-bottom: 10%;
+}
+
+.delivery-sec .delivery-sec-RHS .icon i {
+    background-color: #AD343E;
+    color: white;
+    font-size: 1vw;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.delivery-sec .delivery-sec-RHS .icon p {
+    font-size: 1vw;
+    color: #2C2F24;
+    font-weight: 600;
+}
+
+/* end delivery section */
+
+/* what our customer say section start */
+
+.customer-says {
+    padding: 5% 0 5% 0;
+}
+
+.customer-says .customer-says-title h2 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5%;
+    font-size: 2.5vw;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+}
+
+.customer-says .carousel-div-start .carousel-inner .card {
+    padding: 5%;
+    background-color: #F9F9F7;
+}
+
+.customer-says .carousel-div-start .carousel-inner .card h3 {
+    font-size: 1.5vw;
+    color: #AD343E;
+    font-weight: 700;
+    margin-bottom: 5%;
+}
+
+.customer-says .carousel-div-start .carousel-inner .card p {
+    font-size: 0.9vw;
+    color: #414536;
+}
+
+.customer-says .carousel-div-start .carousel-inner .card h4 {
+    font-size: 1vw;
+    font-weight: 700;
+}
+
+.customer-says .carousel-div-start .carousel-inner .card .card-profile-details .card-profile-img {
+    width: 15%;
+}
+
+/* what our customer say section end */
+
+/* Our Blog & Articles start */
+
+.our-blog-sec {
+    padding: 5% 0 5% 0;
+    background-color: #F9F9F7;
+}
+
+.our-blog-sec h2 {
+    font-size: 2.5vw;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+}
+
+.our-blog-sec a {
+    background-color: #AD343E;
+    border-radius: 30px;
+    border: none;
+    text-decoration: none;
+    color: white;
+    font-size: 1vw;
+    font-weight: 600;
+    padding: 1% 2% 1% 2%;
+    transition: 0.6s;
+}
+
+.our-blog-sec a:hover {
+    transform: scale(1.1);
+    transition: 0.6s;
+    color: white;
+}
+
+.our-blog-sec .card {
+    border-radius: 15px;
+}
+
+.our-blog-sec .card .card-content {
+    padding: 6% 4% 6% 4%;
+}
+
+.our-blog-sec .card b {
+    font-size: 1.3vw;
+    color: #2C2F24;
+}
+
+.our-blog-sec .card p {
+    font-size: 1vw;
+    color: #414536;
+}
+
+.our-blog-sec .small-card {
+    padding-bottom: 5%;
+}
+
+/* Our Blog & Articles end */
+
+/* Pages html start */
+
+.blog {
+    padding: 3% 0 5% 0;
+    background-color: #F9F9F7;
+}
+
+.blog .blog-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 5vw;
+    color: #2C2F24;
+}
+
+.blog .blog-heading p {
+    font-size: 1vw;
+    color: #414536;
+    margin-bottom: 5%;
+}
+
+.blog .card {
+    border: 2px solid #F9F9F7;
+    border-radius: 15px;
+    margin-bottom: 10%;
+    transition: 0.6s;
+}
+
+.blog .card:hover {
+    transform: scale(1.1);
+    transition: 0.6s;
+}
+
+.blog a {
+    text-decoration: none;
+}
+
+.blog .card img {
+    border-radius: 15px 15px 0 0;
+}
+
+.blog .card .content {
+    padding: 10% 6% 10% 6%;
+}
+
+.blog .card .content p {
+    color: #737865;
+    font-weight: 500;
+    font-size: 0.8vw;
+}
+
+.blog .card .content b {
+    color: #2C2F24;
+    font-weight: 600;
+    font-size: 1vw;
+}
+
+/* Pages html end */
+
+/* blog details start */
+.blog-details {
+    padding: 5% 0 5% 0;
+    background-color: #F9F9F7;
+}
+
+.blog-details .body-details {
+    padding: 0 8%;
+}
+
+.blog-details .body-details h2 {
+    font-size: 3.6vw;
+    font-weight: 500;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+    text-align: center;
+}
+
+.blog-details .body-details img {
+    margin: 4% 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.blog-details .body-details h3 {
+    font-size: 1.5vw;
+    font-weight: 700;
+    color: #2C2F24;
+    margin-bottom: 3%;
+}
+
+.blog-details .body-details p {
+    font-size: 1vw;
+    color: #414536;
+    font-weight: 400;
+}
+
+.blog-details .body-details li {
+    font-size: 1vw;
+    color: #414536;
+    font-weight: 400;
+}
+
+/* blog details end  */
+
+/* contact us section start */
+
+.contact-bg {
+    padding: 5% 0 5% 0;
+    background-color: #F9F9F7;
+    height: 78vh;
+}
+
+.contact-bg .top-content h1 {
+    font-size: 5vw;
+    font-weight: 500;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+}
+
+.contact-bg .top-content p {
+    font-size: 1vw;
+    font-weight: 400;
+    color: #495460;
+}
+
+.contact-bg .card {
+    border-radius: 10px;
+    border: none;
+    width: 60% !important;
+    margin-top: 3%;
+}
+
+.contact-bg .card label {
+    font-size: 1vw;
+    color: #2C2F24;
+    padding-bottom: 2%;
+}
+
+.contact-bg .card input,
+.contact-bg .card select {
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid #DBDFD0;
+    padding-left: 10%;
+    outline: none;
+}
+
+.contact-bg .card textarea {
+    border-radius: 10px;
+    border: 1px solid #DBDFD0;
+    padding: 2% 0 0 5%;
+    outline: none;
+}
+
+.contact-bg .card button {
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background-color: #AD343E;
+    font-size: 1vw;
+    font-weight: 700;
+}
+
+.contact-bg .details {
+    padding: 5% 20% 5% 20%;
+    text-align: justify;
+}
+
+.contact-bg .details .details-num {
+    color: #AD343E;
+    font-weight: 900;
+    font-size: 1.3vw;
+}
+
+.contact-bg .details b {
+    font-size: 1.1vw;
+    color: #2C2F24;
+}
+
+.contact-bg .details p {
+    font-size: 1vw;
+    color: #2C2F24;
+    margin-top: 5%;
+}
+
+.book-a-table-map iframe {
+    height: 70vh;
+    width: 100%;
+}
+
+/* contact us section end */
+
+/* about sec start */
+.about-hero-sec-bg {
+    background-image: url(../images/about-hero-sec-img.png);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    height: 65vh;
+    width: 75%;
+    position: relative;
+}
+
+.about-vdo-ply {
+    background: url(../images/about-sec-bg.png) no-repeat center;
+    background-size: cover;
+    height: 80vh;
+    background-attachment: fixed;
+    color: white;
+}
+
+.about-vdo-ply .vdo .icon {
+    background-color: white;
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.about-vdo-ply .vdo i {
+    color: #AD343E;
+    font-size: 2vw;
+}
+
+.about-vdo-ply .vdo h2 {
+    font-size: 4.1vw;
+    font-family: "Playfair Display", serif;
+    color: white;
+    font-weight: 500;
+    margin-top: 5%;
+}
+
+.feature {
+    padding: 5% 0% 5% 0%;
+}
+
+.feature b {
+    font-size: 1.2vw;
+    font-weight: 700;
+    color: #2C2F24;
+}
+
+.feature p {
+    font-size: 1vw;
+    font-weight: 400;
+    color: #414536;
+    margin-top: 3%;
+    padding-right: 5%;
+}
+
+/* a little information section start */
+.information-sec {
+    padding: 5% 0% 5% 0%;
+    background-color: #F9F9F7;
+}
+
+.information-sec h2 {
+    font-size: 4.1vw;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+    font-weight: 500;
+    padding-bottom: 3%;
+}
+
+.information-sec p {
+    font-size: 1vw;
+    color: #414536;
+    font-weight: 400;
+}
+
+.information-sec .card {
+    height: 22vh;
+}
+
+.information-sec img {
+    width: 80%;
+}
+
+/* a little information section end */
+/* about sec end */
+
+/* start menu section */
+.menu-hero-sec {
+    padding: 3% 0 3% 0;
+}
+
+.menu-hero-sec .heading h1 {
+    font-size: 5vw;
+    font-weight: 500;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+}
+
+.menu-hero-sec .nav-item {
+    background-color: transparent !important;
+    border-radius: 30px;
+    border: 2px solid #DBDFD0;
+    width: 12%;
+}
+
+.menu-hero-sec .nav-item .active {
+    background-color: #AD343E !important;
+    color: white;
+    border-radius: 30px;
+}
+
+.menu-hero-sec .nav-item .nav-link {
+    color: #2C2F24;
+    font-weight: 600;
+}
+
+.menu-hero-sec .tab-content {
+    margin-top: 4%;
+}
+
+.menu-hero-sec .tab-content .card {
+    border-radius: 10px;
+    margin-bottom: 10%;
+    transition: 0.6s;
+}
+
+.menu-hero-sec .tab-content .card:hover {
+    transform: scale(1.1);
+    transition: 0.6s;
+}
+
+.menu-hero-sec .tab-content .card h3 {
+    font-size: 1.5vw;
+    color: #AD343E;
+    font-weight: 700;
+}
+
+.menu-hero-sec .tab-content .card b {
+    font-size: 1.2vw;
+    color: #2C2F24;
+}
+
+.menu-hero-sec .tab-content .card p {
+    font-size: 1vw;
+    color: #414536;
+    padding-top: 5%;
+}
+
+.order-app {
+    padding: 5% 0% 5% 0%;
+    background-color: #F9F9F7;
+}
+
+.order-app h2 {
+    font-size: 4.1vw;
+    font-family: "Playfair Display", serif;
+    color: #2C2F24;
+    font-weight: 500;
+}
+
+.order-app p {
+    font-size: 1vw;
+    margin-top: 5%;
+}
+
+.order-app .row-1 {
+    padding: 0 8% 0 4%;
+    /* margin: 5% 0 5%; */
+}
+
+
+.order-app .card {
+    height: 90px;
+    width: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10%;
+}
+
+.order-app .middle-card {
+    zoom: 100%;
+}
+
+/* end menu section */
+/* footer start */
+
+.footer-sec {
+    background-color: #474747;
+    padding: 5% 0 5% 0;
+}
+
+.footer-sec h3 {
+    font-size: 2vw;
+    font-family: "Playfair Display", serif;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.footer-sec .para {
+    font-size: 1vw;
+    font-weight: 400;
+    color: #ADB29E;
+}
+
+.footer-sec .footer-icons {
+    background-color: #AD343E !important;
+    color: white;
+}
+
+.footer-sec .f-heading {
+    font-size: 1vw;
+    color: white;
+    font-weight: 700;
+}
+
+.footer-sec ul {
+    list-style: none;
+    margin-top: 10%;
+}
+
+.footer-sec ul li {
+    font-size: 1vw;
+    color: #DBDFD0;
+    margin-bottom: 8%;
+}
+
+.footer-sec .footer-content {
+    color: white;
+    font-size: 1vw;
+}
+
+.footer-sec .follow {
+    color: white;
+    font-size: 1vw;
+    padding-left: 10%;
+}
+
+.footer-sec .copyright {
+    font-size: 1vw;
+    margin-top: 7%;
+    color: #ADB29E;
+    text-align: center;
+}
+
+.contact-footer-sec {
+    margin-top: 35%;
+}
+/* footer end */
+
+.whatsapp-call {
+    position: fixed;
+    bottom: 5%;
+    right: 2%;
+    
+}
+
+.whatsapp-call img {
+    cursor: pointer;
+    margin-bottom: 20%;
+}
+
+
+@media screen and (max-width:1280px) {
+
+    .top-header-bg .container p,
+    .top-header-bg .container i {
+        font-size: 1.2vw;
+    }
+
+    /* start Browse Our Menu section */
+    .browse-menu-sec h2 {
+        padding-bottom: 3%;
+        font-size: 3vw;
+    }
+
+    .browse-menu-sec .card .card-icons {
+        padding: 10%;
+    }
+
+    .browse-menu-sec .card h3 {
+        font-size: 2vw;
+    }
+
+    .browse-menu-sec .card p {
+        font-size: 1.2vw;
+    }
+
+    .browse-menu-sec .card b {
+        font-size: 1.3vw;
+    }
+
+    .left-bg {
+        height: 50vh;
+    }
+
+    .address-sec .address-main .left-bg .address {
+        bottom: -45px;
+        right: -45px;
+        padding: 5% 5% 5% 5%;
+        height: 230px;
+        width: 270px;
+    }
+
+    .address-sec .address-main .left-bg .address h3 {
+        font-size: 1.4vw;
+    }
+
+    /* Pages html start */
+    .blog .blog-heading h1 {
+        font-size: 6vw;
+    }
+
+    .blog .blog-heading p {
+        font-size: 1.2vw;
+    }
+
+    .blog .card .content p {
+        font-size: 1vw;
+    }
+
+    .blog .card .content b {
+        font-size: 1.2vw;
+    }
+
+    /* Pages html end */
+
+    /* blog details start */
+    .blog-details .body-details h2 {
+        font-size: 3vw;
+    }
+
+    .blog-details .body-details h3 {
+        font-size: 1.6vw;
+    }
+
+    .blog-details .body-details p {
+        font-size: 1.2vw;
+    }
+
+    .blog-details .body-details li {
+        font-size: 1.2vw;
+    }
+
+    /* blog details end */
+
+    /* contact us start */
+    .contact-bg .top-content h1 {
+        font-size: 6vw;
+    }
+
+    .contact-bg .top-content p {
+        font-size: 1.2vw;
+    }
+
+
+    .contact-bg .card label {
+        font-size: 1.2vw;
+    }
+
+    .contact-bg .card button {
+        font-size: 1.2vw;
+    }
+
+    .contact-bg .details .details-num {
+        font-size: 1.5vw;
+    }
+
+    .contact-bg .details b {
+        font-size: 1.4vw;
+    }
+
+    .contact-bg .details p {
+        font-size: 1.2vw;
+    }
+
+    /* contact us end */
+
+    .customer-says .customer-says-title h2 {
+        font-size: 3.9vw;
+    }
+
+    .carousel-div-start .carousel-inner .card h3 {
+        font-size: 1.6vw;
+    }
+
+    .carousel-inner .card p {
+        font-size: 1.1vw;
+    }
+
+    .customer-says .carousel-div-start .carousel-inner .card h4 {
+        font-size: 1.3vw;
+    }
+
+    .our-blog-sec h2 {
+        font-size: 3.9vw;
+    }
+
+    .our-blog-sec a {
+        font-size: 1.2vw;
+    }
+
+    /* about section start */
+    .about-vdo-ply .vdo .icon {
+        height: 80px;
+        width: 80px;
+    }
+
+    .about-vdo-ply .vdo i {
+        font-size: 3vw;
+    }
+
+    .information-sec .card {
+        height: 15vh;
+    }
+
+    /* about section end */
+    .order-app .card {
+        width: 200px;
+    }
+
+    .order-app .middle-card {
+        width: 200px;
+    }
+
+    .footer-sec h3 {
+        font-size: 2.5vw;
+    }
+
+    .footer-sec .para {
+        font-size: 1.2vw;
+    }
+
+    .footer-sec .follow {
+        padding-left: 5%;
+    }
+
+    .footer-sec .copyright {
+        font-size: 1.2vw;
+    }
+}
+
+@media screen and (max-width:1024px) {
+
+    .top-header-bg .container p,
+    .top-header-bg .container i {
+        font-size: 1.2vw;
+    }
+
+    .top-navbar .logo {
+        width: 25%;
+    }
+
+    .top-navbar ul {
+        font-size: 1.2vw;
+    }
+
+    .top-navbar .navbar-btn-book button {
+        width: 135px;
+    }
+
+    .top-bg h1 {
+        font-size: 6vw;
+    }
+
+    .top-bg p {
+        font-size: 1.2vw;
+    }
+
+    .top-bg .left-btn {
+        font-size: 1.2vw;
+    }
+
+    .top-bg .right-btn {
+        font-size: 1.2vw;
+    }
+
+    .left-bg {
+        height: 55vh;
+    }
+
+    .address-sec .address-main .left-bg .address {
+        height: 210px;
+        width: 245px;
+    }
+
+    .address-sec .address-main .left-bg .address h3 {
+        font-size: 1.5vw;
+    }
+
+    .address-sec .address-main .left-bg .address p {
+        font-size: 0.9vw;
+    }
+
+    .address-sec .address-main .right-sides h2 {
+        font-size: 4.5vw;
+    }
+
+    .address-sec .address-main .right-sides p {
+        font-size: 1.2vw;
+    }
+
+    .address-sec .address-main .right-sides button {
+        font-size: 1.2vw;
+    }
+
+    .offer .occasion p {
+        font-size: 1.2vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS h2 {
+        font-size: 4.5vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS p {
+        font-size: 1.2vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS .icon p {
+        font-size: 1.2vw;
+    }
+
+    /* Pages html start */
+    .blog .blog-heading h1 {
+        font-size: 6vw;
+    }
+
+    .blog .card .content p {
+        font-size: 1.2vw;
+    }
+
+    .blog .card .content b {
+        font-size: 1.4vw;
+    }
+
+    /* Pages html end */
+
+    /* blog details start */
+    .blog-details .body-details h2 {
+        font-size: 4vw;
+    }
+
+    .blog-details .body-details h3 {
+        font-size: 1.8vw;
+    }
+
+    .blog-details .body-details p {
+        font-size: 1.4vw;
+    }
+
+    .blog-details .body-details li {
+        font-size: 1.4vw;
+    }
+
+    /* blog details end */
+
+    /* contact us start */
+
+    .contact-bg .top-content h1 {
+        font-size: 6vw;
+    }
+
+    .contact-bg .top-content p {
+        font-size: 1.4vw;
+    }
+
+    .contact-bg .card label {
+        font-size: 1.4vw;
+    }
+
+    .contact-bg .card button {
+        font-size: 1.4vw;
+    }
+
+    .contact-bg .details .details-num {
+        font-size: 1.8vw;
+    }
+
+    .contact-bg .details b {
+        font-size: 1.6vw;
+    }
+
+    .contact-bg .details p {
+        font-size: 1.4vw;
+    }
+
+    /* contact us end */
+
+    /* about section start */
+    .about-vdo-ply .vdo h2 {
+        font-size: 4.5vw;
+    }
+
+    .about-vdo-ply {
+        height: 60vh;
+    }
+
+    .about-vdo-ply .vdo .icon {
+        height: 90px;
+        width: 90px;
+    }
+
+    .about-vdo-ply .vdo i {
+        font-size: 5vw;
+    }
+
+    .information-sec h2 {
+        font-size: 4.5vw;
+    }
+
+    .information-sec p {
+        font-size: 1.2vw;
+    }
+
+    .information-sec .card {
+        height: 18vh;
+    }
+
+    .information-sec img {
+        width: 85%;
+        /* padding-left: 20%; */
+    }
+
+    /* about section end */
+    .menu-hero-sec .nav-item {
+        width: 14%;
+    }
+
+    .menu-hero-sec .tab-content .card h3 {
+        font-size: 1.7vw;
+    }
+
+    .menu-hero-sec .tab-content .card b {
+        font-size: 1.4vw;
+    }
+
+    .menu-hero-sec .tab-content .card p {
+        font-size: 1.2vw;
+    }
+
+    .order-app .card {
+        width: 168px;
+    }
+
+    .order-app h2 {
+        font-size: 4.5vw;
+    }
+
+    .order-app p {
+        font-size: 1.4vw;
+    }
+
+    .order-app .card img {
+        max-width: 85%;
+    }
+
+    .footer-sec h3 {
+        font-size: 3vw;
+    }
+
+    .footer-sec .para {
+        font-size: 1.4vw;
+    }
+
+    .footer-sec ul li p {
+        font-size: 5vw;
+    }
+
+    .footer-sec .follow {
+        padding-left: 0%;
+        font-size: 2vw;
+    }
+
+    p {
+        font-size: 1.4vw;
+    }
+
+    .footer-sec .f-heading {
+        font-size: 2vw;
+    }
+
+    .footer-sec .copyright {
+        font-size: 1.4vw;
+    }
+
+    .contact-footer-sec {
+        margin-top: 45%;
+    }
+}
+
+
+@media screen and (max-width:912px) {
+
+    .top-header-bg .container p,
+    .top-header-bg .container i {
+        font-size: 1.5vw;
+    }
+
+    .top-navbar ul {
+        font-size: 1.5vw;
+        margin-left: 0px;
+    }
+
+    .top-navbar .navbar-btn-book button {
+        width: 110px;
+    }
+
+    .top-bg {
+        height: 33vh;
+    }
+
+    .top-bg h1 {
+        font-size: 7vw;
+    }
+
+    .top-bg p {
+        font-size: 2vw;
+    }
+
+    .top-bg .left-btn {
+        font-size: 3vw;
+        border-radius: 60px;
+    }
+
+    .top-bg .right-btn {
+        font-size: 3vw;
+        border-radius: 60px;
+    }
+
+    .browse-menu-sec .card .card-icons {
+        padding: 7%;
+    }
+
+    .browse-menu-sec .card h3 {
+        font-size: 2.5vw;
+    }
+
+    .browse-menu-sec .card p {
+        font-size: 1.6vw;
+    }
+
+    .browse-menu-sec .card b {
+        font-size: 1.8vw;
+    }
+
+    .browse-menu-sec .card h2 {
+        font-size: 4vw;
+    }
+
+    .left-bg {
+        height: 48vh;
+        width: 100%;
+    }
+
+    .address-sec .address-main .left-bg .address {
+        height: 262px;
+        width: 325px;
+    }
+
+    .address-sec .address-main .left-bg .address h3 {
+        font-size: 2.5vw;
+    }
+
+    .address-sec .address-main .left-bg .address p {
+        font-size: 1.6vw;
+    }
+
+    .address-sec .address-main .left-bg .address i {
+        font-size: 1.6vw;
+    }
+
+    .address-sec .address-main .right-sides h2 {
+        font-size: 7.1vw;
+        margin-top: 10%;
+    }
+
+    .address-sec .address-main .right-sides p {
+        font-size: 1.6vw;
+    }
+
+    .address-sec .address-main .right-sides button {
+        font-size: 3vw;
+        border-radius: 60px;
+    }
+
+    .offer h2 {
+        font-size: 8vw;
+    }
+
+    .offer .occasion h3 {
+        font-size: 2.5vw;
+    }
+
+    .offer .occasion p {
+        font-size: 1.6vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS h2 {
+        font-size: 7.1vw;
+        margin-top: 10%;
+    }
+
+    .delivery-sec .delivery-sec-RHS p {
+        font-size: 1.6vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS .icon i {
+        font-size: 1.6vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS .icon p {
+        font-size: 1.6vw;
+    }
+
+    /* Pages html start */
+    .blog .blog-heading h1 {
+        font-size: 6.5vw;
+    }
+
+    .blog .blog-heading p {
+        font-size: 1.6vw;
+    }
+
+    .blog .card .content p {
+        font-size: 1.4vw;
+    }
+
+    .blog .card .content b {
+        font-size: 1.6vw;
+    }
+
+    /* Pages html end */
+
+    /* blog details start */
+    .blog-details .body-details h2 {
+        font-size: 3.3vw;
+    }
+
+    .blog-details .body-details h3 {
+        font-size: 2vw;
+    }
+
+    .blog-details .body-details p {
+        font-size: 1.6vw;
+    }
+
+    .blog-details .body-details li {
+        font-size: 1.6vw;
+    }
+
+    /* blog details end */
+
+
+    /* contact us start */
+
+    .contact-bg .top-content h1 {
+        font-size: 7vw;
+    }
+
+    .contact-bg .top-content p {
+        font-size: 1.6vw;
+    }
+
+    .contact-bg .card {
+        width: 70% !important;
+    }
+
+    .contact-bg .card label {
+        font-size: 1.6vw;
+    }
+
+    .contact-bg .card button {
+        font-size: 1.6vw;
+    }
+
+    .contact-bg .details .details-num {
+        font-size: 2vw;
+    }
+
+    .contact-bg .details b {
+        font-size: 1.8vw;
+    }
+
+    .contact-bg .details p {
+        font-size: 1.6vw;
+    }
+
+    /* contact us end */
+
+    /* about section start */
+
+    .about-vdo-ply .vdo h2 {
+        font-size: 7.1vw;
+    }
+
+    .feature b {
+        font-size: 2.2vw;
+    }
+
+    .feature p {
+        font-size: 1.6vw;
+    }
+
+    .information-sec h2 {
+        font-size: 7.1vw;
+    }
+
+    .information-sec p {
+        font-size: 1.6vw;
+    }
+
+    .information-sec .card {
+        height: 11vh;
+    }
+
+    .information-sec img {
+        width: 100%;
+        margin-top: 10%;
+    }
+
+    /* about section end */
+    .menu-hero-sec .nav-item {
+        width: 20%;
+    }
+
+    .menu-hero-sec .tab-content .card h3 {
+        font-size: 2.5vw;
+    }
+
+    .menu-hero-sec .tab-content .card b {
+        font-size: 2vw;
+    }
+
+    .menu-hero-sec .tab-content .card p {
+        font-size: 1.6vw;
+    }
+
+    .order-app h2 {
+        font-size: 5vw;
+    }
+
+    .order-app p {
+        font-size: 1.6vw;
+    }
+
+    .order-app .row-1 {
+        padding: 0;
+    }
+
+    .order-app .middle-card {
+        zoom: normal;
+        margin: 0% 0 10% 0;
+    }
+
+    .order-app .card {
+        width: 220px;
+    }
+
+    .footer-sec .copyright {
+        font-size: 1.6vw;
+    }
+
+    .contact-footer-sec {
+        margin-top: -15%;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .hide-mobile {
+        display: none;
+    }
+
+    .top-header-bg .container p,
+    .top-header-bg .container i {
+        font-size: 2vw;
+    }
+
+    .social-bg {
+        height: 20px;
+        width: 20px;
+
+    }
+
+    .top-navbar h2 {
+        font-size: 5vw;
+    }
+
+    .top-bg p {
+        font-size: 3vw;
+    }
+
+    .browse-menu-sec h2 {
+        font-size: 6vw;
+        padding-bottom: 5%;
+        padding-top: 6%;
+    }
+
+    .browse-menu-sec .card h3 {
+        font-size: 5vw;
+    }
+
+    .browse-menu-sec .card p {
+        font-size: 3vw;
+    }
+
+    .browse-menu-sec .card b {
+        font-size: 3.8vw;
+    }
+
+    .address-sec .address-main .left-bg .address {
+        height: 195px;
+        width: 240px;
+    }
+
+    .address-sec .address-main .left-bg .address {
+        bottom: -10px;
+        right: -10px;
+    }
+
+    .address-sec .address-main .left-bg .address h3 {
+        font-size: 5vw;
+    }
+
+    .address-sec .address-main .left-bg .address p {
+        font-size: 3vw;
+    }
+
+    .address-sec .address-main .left-bg .address i {
+        font-size: 3vw;
+    }
+
+    .address-sec .address-main .right-sides h2 {
+        font-size: 8vw;
+    }
+
+    .address-sec .address-main .right-sides p {
+        font-size: 3vw;
+    }
+
+    .offer h2 {
+        font-size: 8vw;
+    }
+
+    .offer .occasion h3 {
+        font-size: 5vw;
+    }
+
+    .offer .occasion p {
+        font-size: 3vw;
+    }
+
+    .delivery-sec img {
+        width: 100%;
+
+    }
+
+    .delivery-sec .img-1 {
+        margin-top: 10%;
+    }
+
+    .delivery-sec .img-2 {
+        margin-top: 7%;
+    }
+
+    .delivery-sec .delivery-sec-RHS h2 {
+        font-size: 8vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS p {
+        font-size: 3vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS .icon p {
+        font-size: 3vw;
+    }
+
+    .delivery-sec .delivery-sec-RHS .icon i {
+        font-size: 3vw;
+    }
+
+
+    /* Pages html start */
+    .blog .blog-heading h1 {
+        font-size: 7vw;
+    }
+
+    .blog .blog-heading p {
+        font-size: 3vw;
+    }
+
+    .blog .card .content p {
+        font-size: 3vw;
+    }
+
+    .blog .card .content b {
+        font-size: 3.5vw;
+    }
+
+    /* Pages html end */
+
+    /* blog details start */
+
+    .blog-details {
+        padding: 0;
+    }
+
+    .blog-details .body-details h2 {
+        font-size: 4vw;
+    }
+
+    .blog-details .body-details h3 {
+        font-size: 3.5vw;
+    }
+
+    .blog-details .body-details p {
+        font-size: 3vw;
+    }
+
+    .blog-details .body-details li {
+        font-size: 3vw;
+    }
+
+    /* blog details end */
+
+    /* contact us start */
+    .contact-bg .card {
+        width: 100% !important;
+    }
+
+    .contact-bg .card label {
+        font-size: 3vw;
+    }
+
+    .contact-bg .card button {
+        font-size: 3vw;
+    }
+
+    .contact-bg .details {
+        padding: 5% 5% 5% 5%;
+    }
+
+    .contact-bg .details .details-num {
+        font-size: 4.5vw;
+    }
+
+    .contact-bg .details b {
+        font-size: 4vw;
+    }
+
+    .contact-bg .details p {
+        font-size: 3vw;
+        margin-top: 1%;
+    }
+
+    .mobile-menu .dropdown-menu {
+        min-width: 22rem !important;
+    }
+
+    .mobile-menu ul li {
+        font-size: 3.5vw;
+        padding-left: 5%;
+        line-height: 4;
+    }
+
+    /* contact us end */
+
+    .customer-says .customer-says-title h2 {
+        font-size: 8vw;
+    }
+
+    .customer-says .carousel-div-start .carousel-inner .card h3 {
+        font-size: 4vw;
+    }
+
+    .customer-says .carousel-div-start .carousel-inner .card p {
+        font-size: 3.5vw;
+    }
+
+    .customer-says .carousel-div-start .carousel-inner .card h4 {
+        font-size: 4vw;
+    }
+
+
+    .our-blog-sec h2 {
+        font-size: 8vw;
+    }
+
+    .our-blog-sec a {
+        font-size: 2vw;
+    }
+
+    .our-blog-sec .card p {
+        font-size: 3.5vw;
+    }
+
+    .our-blog-sec .card b {
+        font-size: 4vw;
+    }
+
+    .our-blog-sec .card {
+        margin-bottom: 10%;
+    }
+
+    .book-a-table-map iframe {
+        height: 70vh;
+        width: 100%;
+    }
+
+
+    /* about section start */
+
+    .about-vdo-ply {
+        height: 55vh;
+    }
+
+    .about-vdo-ply .vdo .icon {
+        height: 65px;
+        width: 65px;
+    }
+
+    .about-vdo-ply .vdo i {
+        font-size: 8vw;
+    }
+
+    .about-vdo-ply .vdo h2 {
+        font-size: 8vw;
+    }
+
+    .feature b {
+        font-size: 4vw;
+    }
+
+    .feature p {
+        font-size: 3.5vw;
+    }
+
+    .information-sec h2 {
+        font-size: 8vw;
+    }
+
+    .information-sec p {
+        font-size: 3.5vw;
+    }
+
+    .information-sec .card {
+        height: 15vh;
+    }
+
+    /* about section end */
+
+    .menu-hero-sec .heading h1 {
+        font-size: 9vw;
+    }
+
+    .menu-hero-sec .nav-item {
+        width: 40%;
+    }
+
+    .menu-hero-sec .tab-content .card h3 {
+        font-size: 4.5vw;
+    }
+
+    .menu-hero-sec .tab-content .card b {
+        font-size: 4vw;
+    }
+
+    .menu-hero-sec .tab-content .card p {
+        font-size: 3.5vw;
+    }
+
+    .menu-hero-sec .tab-content .card {
+        margin-bottom: 10%;
+    }
+
+    .order-app .row-1 {
+        padding: 0;
+        margin: 0;
+    }
+
+    .order-app .row-2 {
+        padding: 0px 0px;
+    }
+
+    .order-app h2 {
+        font-size: 9vw;
+    }
+
+    .order-app p {
+        font-size: 3.5vw;
+    }
+
+    .order-app .row-2 {
+        margin: 0;
+    }
+
+    .order-app .middle-card {
+        margin: 0% 0 0% 0;
+    }
+
+    .order-app .card {
+        width: 330px;
+    }
+
+    .footer-sec h3 {
+        font-size: 8vw;
+    }
+
+    p {
+        font-size: 3.5vw;
+    }
+
+    .social-bg {
+        height: 30px;
+        width: 30px;
+    }
+
+    .footer-sec .follow {
+        font-size: 4vw;
+    }
+
+    .footer-sec .f-heading {
+        font-size: 4vw;
+    }
+
+    .footer-sec .copyright {
+        font-size: 3vw;
+        margin-top: 15%;
+    }
+
+    .contact-footer-sec {
+        margin-top: 100%;
+    }
+}
+
+@media screen and (min-width:600px) {
+    .hide-desktop {
+        display: none;
+    }
+}
